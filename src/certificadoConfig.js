@@ -8,7 +8,7 @@
 export const LARGURA = 1123
 export const ALTURA = 794
 
-export const SITE_URL = 'https://saxofone-event.vercel.app'
+export const SITE_URL = 'https://evento.aprimorsax.com.br'
 export const URL_VALIDACAO = `${SITE_URL}/certificado/validar`
 
 export const EVENTO = {
