@@ -1,13 +1,5 @@
-import { timingSafeEqual } from 'node:crypto'
 import { sql, garantirTabela } from './_db.js'
-
-function senhaValida(recebida) {
-  const esperada = process.env.ADMIN_PASSWORD
-  if (!esperada || typeof recebida !== 'string') return false
-  const a = Buffer.from(recebida)
-  const b = Buffer.from(esperada)
-  return a.length === b.length && timingSafeEqual(a, b)
-}
+import { senhaValida } from './_auth.js'
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
